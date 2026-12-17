@@ -1,5 +1,7 @@
 # Financial news search
 
+![Financial News Search](images/cover.png)
+
 Search 30,000 financial headlines by meaning, not only by exact words. A search for "firms warn about weak profits" also finds "Sina Posts Upbeat Q3 Profit, Issues Weak Q4 Forecast".
 
 **Result:** about 6 of the top 10 results are relevant, against 5 of 10 for keyword search, on 40 test queries.

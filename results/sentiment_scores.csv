@@ -1,0 +1,4 @@
+Method,Accuracy,Macro F1
+Always guess neutral,0.5358,0.2326
+VADER word list (first version),0.5075,0.4712
+Trained model (this version),0.7155,0.6882

@@ -1,0 +1,8 @@
+# data and index files are too big for GitHub
+data/*.csv
+data/*.pkl
+!data/test_queries.csv
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.env

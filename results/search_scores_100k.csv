@@ -1,0 +1,5 @@
+Method,Precision@10,Recall@10,F1@10,Found any@10,MAP,NDCG@10
+Keywords only,0.545,0.0214,0.0409,0.925,0.3959,0.5715
+Keywords + meaning,0.615,0.0244,0.0465,0.975,0.5019,0.6351
+Keywords + meaning + synonyms,0.615,0.0245,0.0466,0.975,0.4838,0.6317
+Keywords + meaning + feedback,0.59,0.0236,0.0449,0.975,0.463,0.6116

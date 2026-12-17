@@ -1,0 +1,41 @@
+query,tickers,source
+Apple iPhone earnings,AAPL,course
+Tesla electric vehicle production,TSLA,course
+Amazon retail sales,AMZN,course
+Google advertising revenue,GOOG GOOGL,course
+Facebook user engagement,FB,course
+Netflix streaming subscribers,NFLX,course
+Nvidia chip demand,NVDA,course
+ExxonMobil oil prices,XOM,course
+Pfizer vaccine news,PFE,course
+Coca-Cola beverages sales,KO,course
+McDonalds restaurant earnings,MCD,course
+IBM cloud computing growth,IBM,course
+Bank of America profit,BAC,added
+Alibaba online shopping growth,BABA,added
+Citigroup trading revenue,C,added
+Caterpillar machinery demand,CAT,added
+Cisco network equipment sales,CSCO,added
+Chipotle food safety problems,CMG,added
+Salesforce cloud software revenue,CRM,added
+Delta Air Lines passenger traffic,DAL,added
+eBay marketplace earnings,EBAY,added
+FedEx shipping volumes,FDX,added
+Gilead hepatitis drug sales,GILD,added
+GameStop video game sales,GME,added
+Home Depot home improvement demand,HD,added
+Johnson & Johnson lawsuit,JNJ,added
+Eli Lilly drug trial results,LLY,added
+Lockheed Martin defense contract,LMT,added
+Macys store closings,M,added
+Mastercard payment growth,MA,added
+Merck cancer drug approval,MRK,added
+Morgan Stanley quarterly profit,MS,added
+Micron memory chip prices,MU,added
+Oracle database software earnings,ORCL,added
+Pepsi snack sales,PEP,added
+Qualcomm patent licensing dispute,QCOM,added
+Verizon wireless subscribers,VZ,added
+Wells Fargo accounts scandal,WFC,added
+Yahoo takeover bid,YHOO,added
+BlackBerry smartphone sales,BBRY,added
